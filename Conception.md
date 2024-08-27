@@ -30,3 +30,11 @@ ENTITY : Business-soft-skills
 |:---------------:|:-------:|:------------------:|:-----------:|:---------------------------------------:|
 | Name            | Text    | 100                | yes         | Team work                               |
 
+
+### Modèle Conceptuel des Données (MCD)
+
+![image](https://github.com/user-attachments/assets/c84da3b1-8ae6-4fee-bd74-9d74af1cb687)
+
+### Modèle Logique des Données Relationnel (MLD-R)
+
+[1724053748235.pdf](https://github.com/user-attachments/files/16762830/1724053748235.pdf)
