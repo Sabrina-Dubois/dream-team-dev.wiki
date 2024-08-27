@@ -37,4 +37,5 @@ ENTITY : Business-soft-skills
 
 ### Modèle Logique des Données Relationnel (MLD-R)
 
-[1724053748235.pdf](https://github.com/user-attachments/files/16762830/1724053748235.pdf)
+![image](https://github.com/user-attachments/assets/e79eb8fd-4e0b-4c08-b030-dbc4df74b0e2)
+
