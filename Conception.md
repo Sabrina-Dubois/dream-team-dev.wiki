@@ -33,8 +33,9 @@ ENTITY : Business-soft-skills
 
 ### Modèle Conceptuel des Données (MCD)
 
-![image](https://github.com/user-attachments/assets/c84da3b1-8ae6-4fee-bd74-9d74af1cb687)
+
+![Capture d'écran 2024-08-28 125948](https://github.com/user-attachments/assets/70c7b8a1-255c-436a-a875-083ac59f1d5d)
 
 ### Modèle Logique des Données Relationnel (MLD-R)
 
-![mld](https://github.com/user-attachments/assets/06c0a5d4-d837-4542-88c4-487e701bc7e2)
+![Capture d'écran 2024-08-28 125929](https://github.com/user-attachments/assets/ed845f13-8fd5-4bff-b7cc-b3d8ee1596da)
