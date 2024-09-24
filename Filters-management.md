@@ -3,11 +3,19 @@
 ### 1) Data dictionnary
 
 
-#### Entité : recipe
+#### Entité : Skills
 | Attribut      | Type    | Longueur/Précision | Obligatoire | Exemple                     |
 |:-------------:|:-------:|:------------------:|:-----------:|:---------------------------:|
-| **Nom**       | Texte   | 200                | Oui         | Carrot cake                 |
-| Image         | Texte   | 41                 | Oui         | dhgf-qsjbjqkfvk-fjqdbqd.jpg |
+| **Nom**       | Text   | 200                | Oui         |                 |
+
+
+#### Entité : Filters
+| Attribut      | Type    | Longueur/Précision | Obligatoire | Exemple                     |
+|:-------------:|:-------:|:------------------:|:-----------:|:---------------------------:|
+| Number / name???      | Texte   | 200                | Oui         |                |
+| Keyword       | Texte   | 200                | Oui         | Security               |
+
+
 
 
 
